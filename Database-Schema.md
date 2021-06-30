@@ -11,7 +11,7 @@
 | bio    | string(999)    |   not null | |
 
 
-### destination
+### destinations
 |column name| data type| constraints|
 |-------|-------|------|
 | id    | int | not null, primary key, auto increment|
