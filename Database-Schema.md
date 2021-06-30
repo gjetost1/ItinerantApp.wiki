@@ -1,4 +1,5 @@
-![Itinerant (5)](https://user-images.githubusercontent.com/73906585/123981418-e9210600-d987-11eb-86cf-109454f217c6.png)
+![Itinerant (6)](https://user-images.githubusercontent.com/73906585/123981948-46b55280-d988-11eb-9382-c221f957c886.png)
+
 
 
 
@@ -22,6 +23,7 @@
 | destinationType   | var(20)    |   not null |
 | city   | var(50)    |   not null |
 | state  | var(20)    |   not null |
+| address|  var(20)    |   not null |
 | lat    | float(15)    |   not null |
 | lng    | float(15)    |   not null |
 |description| text| not null|
